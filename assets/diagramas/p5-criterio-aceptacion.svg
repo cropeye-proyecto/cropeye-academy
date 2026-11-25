@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" role="img" aria-labelledby="t d" font-family="-apple-system, Segoe UI, Roboto, Arial, sans-serif">
+  <title id="t">Dos condiciones y un solo veredicto</title>
+  <desc id="d">El criterio de aceptación exige el mejor F1 de campo y un piso de 0,90 en PlantVillage. La versión 2 cumple ambas condiciones con 0,498 y 0,908. La versión 3 mejora la exactitud de campo pero cae a 0,596 en PlantVillage y queda descartada.</desc>
+  <rect width="680" height="320" fill="#F6F4EE"/>
+  <text x="30" y="34" font-size="16" font-weight="700" fill="#2C2520">El criterio, escrito antes de entrenar</text>
+  <rect x="30" y="50" width="300" height="60" rx="8" fill="#F3EADF" stroke="#9A6B3F" stroke-width="1.5"/>
+  <text x="46" y="76" font-size="14" font-weight="700" fill="#2C2520">Condición 1</text>
+  <text x="46" y="96" font-size="13" fill="#685B50">mejor F1 macro en campo</text>
+  <rect x="350" y="50" width="300" height="60" rx="8" fill="#F3EADF" stroke="#9A6B3F" stroke-width="1.5"/>
+  <text x="366" y="76" font-size="14" font-weight="700" fill="#2C2520">Condición 2</text>
+  <text x="366" y="96" font-size="13" fill="#685B50">PlantVillage no baja de 0,90</text>
+  <g font-size="13" fill="#2C2520">
+    <text x="30" y="150" font-weight="700">v2</text>
+    <text x="30" y="222" font-weight="700">v3</text>
+  </g>
+  <rect x="80" y="132" width="120" height="26" rx="4" fill="#4F6F52"/>
+  <text x="210" y="150" font-size="13" fill="#2C2520">F1 campo 0.498 · cumple</text>
+  <rect x="80" y="166" width="218" height="26" rx="4" fill="#739072"/>
+  <text x="308" y="184" font-size="13" fill="#2C2520">PlantVillage 0.908 · cumple</text>
+  <rect x="80" y="204" width="103" height="26" rx="4" fill="#9A6B3F"/>
+  <text x="193" y="222" font-size="13" fill="#2C2520">F1 campo 0.426 · no</text>
+  <rect x="80" y="238" width="143" height="26" rx="4" fill="#9A6B3F"/>
+  <text x="233" y="256" font-size="13" fill="#2C2520">PlantVillage 0.596 · no</text>
+  <rect x="30" y="276" width="620" height="32" rx="8" fill="#F3EADF" stroke="#9A6B3F" stroke-width="1.5"/>
+  <text x="340" y="297" text-anchor="middle" font-size="14" fill="#2C2520">v2 se publica · v3 se descarta aunque tenga la mejor exactitud de campo</text>
+</svg>

@@ -181,6 +181,49 @@
           "kind": "cierre"
         }
       ]
+    },
+    {
+      "id": "p5",
+      "title": "La historia del modelo",
+      "summary": "Cómo el modelo llegó a su versión actual: la primera versión que falló en campo, la que se descartó con el mejor número, una prueba contaminada y el cambio de estrategia que produjo la versión 4.",
+      "lessons": [
+        {
+          "id": "p5-18",
+          "title": "La versión 1: cuando el laboratorio miente",
+          "summary": "La primera versión, sus cuatro mediciones y la distancia entre el modelo y el arnés con que se lo evalúa.",
+          "minutes": 13,
+          "file": "content/lessons/p5-18-laboratorio-que-miente.md"
+        },
+        {
+          "id": "p5-19",
+          "title": "La versión 3: el criterio que se escribe antes",
+          "summary": "El doble criterio de aceptación y la versión con la mejor exactitud que se descartó por no cumplirlo.",
+          "minutes": 12,
+          "file": "content/lessons/p5-19-criterio-antes-de-entrenar.md"
+        },
+        {
+          "id": "p5-20",
+          "title": "La fuga de PlantDoc: la prueba ya estaba en el entrenamiento",
+          "summary": "Cómo una colección entró en los dos lados de la medición y qué protocolo impide que vuelva a ocurrir.",
+          "minutes": 13,
+          "file": "content/lessons/p5-20-fuga-de-plantdoc.md"
+        },
+        {
+          "id": "p5-21",
+          "title": "La versión 4: tres modelos, un promedio y una factura",
+          "summary": "El cambio de estrategia hacia modelos fundacionales, la calibración del conjunto y su costo operativo.",
+          "minutes": 14,
+          "file": "content/lessons/p5-21-ensemble-y-su-factura.md"
+        },
+        {
+          "id": "p5-cierre",
+          "title": "Cierre: preguntas de la comisión",
+          "summary": "Preguntas difíciles sobre toda la parte, para practicar la defensa en voz alta.",
+          "minutes": 10,
+          "file": "content/lessons/p5-cierre.md",
+          "kind": "cierre"
+        }
+      ]
     }
   ]
 }

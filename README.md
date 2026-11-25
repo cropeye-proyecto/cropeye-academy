@@ -14,6 +14,7 @@ Sitio publicado: https://cropeye-proyecto.github.io/cropeye-academy/
 | 2 | La solución | p2-03 a p2-05 y cierre |
 | 3 | Las piezas en detalle | p3-06 a p3-12 y cierre |
 | 4 | Cómo se conectan | p4-13 a p4-17 y cierre |
+| 5 | La historia del modelo | p5-18 a p5-21 y cierre |
 
 Cada lección trae objetivos, diagramas, fragmentos de código comentados, autoevaluación y una pregunta de la comisión. Cada cierre reúne de 4 a 6 preguntas de la comisión con respuesta modelo y "qué no decir". El progreso se guarda solo en el navegador (`localStorage`).
 

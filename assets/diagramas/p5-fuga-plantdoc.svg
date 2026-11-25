@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" role="img" aria-labelledby="t d" font-family="-apple-system, Segoe UI, Roboto, Arial, sans-serif">
+  <title id="t">Una colección, dos lados de la medición</title>
+  <desc id="d">La colección PlantDoc alimenta el entrenamiento de la versión 2. Al preparar el conjunto de campo, una parte de esa misma colección vuelve a aparecer en el bloque de prueba, marcado en color de alerta. El protocolo de la versión 4 agrega registro de procedencia y descarte por huella perceptual para separar los dos lados.</desc>
+  <rect width="680" height="320" fill="#F6F4EE"/>
+  <text x="30" y="32" font-size="16" font-weight="700" fill="#2C2520">La misma colección en los dos lados de la medición</text>
+  <rect x="40" y="52" width="150" height="64" rx="8" fill="#739072"/>
+  <text x="115" y="80" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">PlantDoc</text>
+  <text x="115" y="100" font-size="12" fill="#F6F4EE" text-anchor="middle">fotos de campo</text>
+  <path d="M190 84 L 260 84" stroke="#685B50" stroke-width="2"/>
+  <path d="M252 78 L 262 84 L 252 90 Z" fill="#685B50"/>
+  <rect x="262" y="52" width="170" height="64" rx="8" fill="#E4E0D4" stroke="#D5CEBE" stroke-width="2"/>
+  <text x="347" y="80" font-size="13" font-weight="700" fill="#2C2520" text-anchor="middle">entrenamiento de v2</text>
+  <text x="347" y="99" font-size="12" fill="#685B50" text-anchor="middle">partición 70 / 10 / 20</text>
+  <path d="M347 116 L 347 156" stroke="#685B50" stroke-width="2"/>
+  <path d="M341 148 L 347 158 L 353 148 Z" fill="#685B50"/>
+  <rect x="262" y="158" width="170" height="64" rx="8" fill="#F3EADF" stroke="#9A6B3F" stroke-width="2"/>
+  <text x="347" y="186" font-size="13" font-weight="700" fill="#2C2520" text-anchor="middle">prueba de campo</text>
+  <text x="347" y="205" font-size="12" fill="#9A6B3F" text-anchor="middle">incluye fotos ya entrenadas</text>
+  <path d="M115 116 C 115 190, 180 190, 258 190" stroke="#9A6B3F" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="248" cy="190" r="5" fill="#9A6B3F"/>
+  <g font-size="12" fill="#9A6B3F">
+    <text x="120" y="152">fuga: el mismo material</text>
+    <text x="120" y="170">en los dos lados</text>
+  </g>
+  <rect x="462" y="52" width="180" height="170" rx="8" fill="#FFFFFF" stroke="#D5CEBE" stroke-width="2"/>
+  <text x="552" y="78" font-size="13" font-weight="700" fill="#2C2520" text-anchor="middle">Cierre en v4</text>
+  <g font-size="12" fill="#4F6F52">
+    <text x="478" y="106">· procedencia por foto</text>
+    <text x="478" y="130">· licencia por foto</text>
+    <text x="478" y="154">· dHash: descarta toda</text>
+    <text x="490" y="172">prueba que coincide</text>
+    <text x="478" y="196">· conjunto externo: 76</text>
+  </g>
+  <rect x="30" y="252" width="620" height="46" rx="8" fill="#F3EADF" stroke="#9A6B3F" stroke-width="1.5"/>
+  <text x="340" y="272" text-anchor="middle" font-size="13" fill="#2C2520">Separar por carpeta no separa por origen. La huella perceptual sí:</text>
+  <text x="340" y="290" text-anchor="middle" font-size="13" fill="#2C2520">la misma foto recortada, rotada o renombrada sigue siendo la misma foto.</text>
+</svg>
